@@ -1,0 +1,21 @@
+/* sgrm-frontend/src/index.css */
+body {
+  background-color: #e9ecef;
+}
+
+.tooltip-inner {
+  background-color: #343a40;
+  color: white;
+}
+
+/* Adiciona uma transição suave para as linhas da tabela */
+.table tbody tr {
+  transition:
+    background-color 0.2s ease-in-out,
+    opacity 0.3s ease-in-out;
+}
+
+/* Troca o estilo de riscado por opacidade */
+.delivery-delivered {
+  opacity: 0.6;
+}
